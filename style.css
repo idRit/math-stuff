@@ -1,0 +1,50 @@
+body{
+  background-color: #eaf4fc;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#canvas{
+  /* position: absolute; */
+  top: 10px;
+  /* left: 100px; */
+  width: 100%;
+  z-index:1;
+  /* border: #69821b solid 2px; */
+}
+
+.valueDisplay{
+  position: relative;
+  color: #69821b;
+  margin-left: 720px;
+  font-family: Helvetica, Arial, sans-serif;
+  font-weight:600;
+  display: none;
+}
+
+.Slider{
+  -webkit-appearance: none;
+  position: relative;
+  margin-top: 5px;
+  margin-left: 720px;
+  margin-bottom: 20px;
+
+  background: none;
+  height:16px;
+  width:250px;
+  border-radius: 8px;
+  border: 2px solid #69821b;
+  display: none;
+}
+
+.Slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width:12px;
+  height:12px;
+  border-radius: 6px;
+  background: #69821b;
+  outline: none;
+  display: none;
+}
